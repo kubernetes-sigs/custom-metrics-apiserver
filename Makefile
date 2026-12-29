@@ -7,7 +7,7 @@ GOPATH:=$(shell go env GOPATH)
 
 VERSION?=latest
 
-GOLANGCI_VERSION:=2.12.2
+GOLANGCI_VERSION:=2.16.0
 
 .PHONY: all
 all: build-test-adapter
